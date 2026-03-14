@@ -25,6 +25,7 @@ public class SceneDirector : MonoBehaviour
     public MissionZoneVisualizer missionRing;
 
     // Internal State
+    private CharacterController playerCC;
     private int currentIndex = 0;
     private GameAction currentAction;
     private GameObject activeMarker;
@@ -33,10 +34,17 @@ public class SceneDirector : MonoBehaviour
     private float currentWaitTimer = 0f; // NEW: Timer
     
     // NEW: Prevents completing the mission while marker is still flying
-    private bool isMarkerAnimating = false; 
+    private bool isMarkerAnimating = false;
+
+    // Cache for ShowZone throttling
+    private Vector3 lastZonePosition;
+    private float lastZoneRadius = -1f;
 
     void Start()
     {
+        if (playerScript != null)
+            playerCC = playerScript.GetComponent<CharacterController>();
+
         if (markerPrefab != null)
         {
             activeMarker = Instantiate(markerPrefab);
@@ -75,6 +83,7 @@ public class SceneDirector : MonoBehaviour
     void PlayAction(GameAction action)
     {
         if (missionRing != null) missionRing.HideZone();
+        lastZoneRadius = -1f; // Force ShowZone refresh on next Distance action
         currentAction = action;
         Debug.Log($"[DIRECTOR] Starting Action: '{action.actionName}' | Type: {action.type} | Trigger: {action.trigger}");
 
@@ -89,8 +98,7 @@ public class SceneDirector : MonoBehaviour
         if (action.type != ActionType.MovePlayer)
         {
             // Ensure physics are on (just in case)
-            CharacterController cc = playerScript.GetComponent<CharacterController>();
-            if (cc != null) cc.enabled = true;
+            if (playerCC != null) playerCC.enabled = true;
             playerScript.enabled = true;
         }
 
@@ -122,7 +130,7 @@ public class SceneDirector : MonoBehaviour
                 break;
             case ActionType.Dialog:
                 string name = action.actor == Actor.Lina ? "Lina" : "Player";
-                UIManager.Instance.ShowDialog(name, action.dialogText, action.dialogType == DialogType.Thought);
+                UIManager.Instance.ShowDialog(action.actor, name, action.dialogText, action.dialogType == DialogType.Thought);
                 if (linaScript != null) {
                     ApplyLinaState(action);
                     if (action.actor == Actor.Lina && action.dialogType == DialogType.Spoken) linaScript.StartTalking(action.dialogText);
@@ -188,9 +196,8 @@ public class SceneDirector : MonoBehaviour
 
         // 2. Disable Controls
         // IMPORTANT: Disable the SCRIPT itself so it stops calculating physics/input
-        playerScript.enabled = false; 
-        CharacterController cc = playerScript.GetComponent<CharacterController>();
-        if (cc != null) cc.enabled = false;
+        playerScript.enabled = false;
+        if (playerCC != null) playerCC.enabled = false;
 
         // 3. The Time Loop (Guaranteed to finish)
         float elapsed = 0f;
@@ -217,7 +224,7 @@ public class SceneDirector : MonoBehaviour
         playerTrans.rotation = target.rotation;
 
         // 5. Re-enable Controls
-        if (cc != null) cc.enabled = true;
+        if (playerCC != null) playerCC.enabled = true;
         playerScript.enabled = true; // Turn the script back on
 
         Debug.Log("[MOVE PLAYER] Finished! Calling NextAction...");
@@ -257,7 +264,13 @@ public class SceneDirector : MonoBehaviour
             switch (currentAction.trigger)
             {
                 case TriggerType.Click:
-                    if (Mouse.current.leftButton.wasPressedThisFrame) shouldAdvance = true;
+                    if (Mouse.current.leftButton.wasPressedThisFrame)
+                    {
+                        if (UIManager.Instance.IsTypewriterRunning)
+                            UIManager.Instance.CompleteTypewriter(); // First click: finish text instantly
+                        else
+                            shouldAdvance = true; // Second click: advance
+                    }
                     break;
 
                 case TriggerType.Distance:
@@ -269,11 +282,16 @@ public class SceneDirector : MonoBehaviour
                         // 2. Calculate Distance (Skin to Center)
                         float currentDist = GetDistancePlayerSkinToSphere(currentAction.targetObject);
 
-                        // --- VISUALIZE ---
+                        // --- VISUALIZE (throttled: only update when changed) ---
                         if (missionRing != null)
                         {
-                            // Show the bubble at the Target's real position (floating or floor)
-                            missionRing.ShowZone(currentAction.targetObject.position, zoneRadius);
+                            Vector3 zonePos = currentAction.targetObject.position;
+                            if (zonePos != lastZonePosition || zoneRadius != lastZoneRadius)
+                            {
+                                missionRing.ShowZone(zonePos, zoneRadius);
+                                lastZonePosition = zonePos;
+                                lastZoneRadius = zoneRadius;
+                            }
                         }
                         // -----------------
 
@@ -300,49 +318,6 @@ public class SceneDirector : MonoBehaviour
         }
 
         if (shouldAdvance) NextAction();
-    }
-
-    // Calculates distance from PLAYER'S SKIN to TARGET'S SKIN
-    float GetSmartDistance(Vector3 playerPos, Transform target)
-    {
-        // 1. Get Player Radius
-        float playerRadius = 0.5f;
-        var cc = playerScript.GetComponent<CharacterController>();
-        if (cc != null) playerRadius = cc.radius * playerScript.transform.lossyScale.x;
-        else 
-        {
-            var col = playerScript.GetComponent<CapsuleCollider>();
-            if (col != null) playerRadius = col.radius * playerScript.transform.lossyScale.x;
-        }
-
-        Vector3 flatPlayerPos = playerPos;
-        flatPlayerPos.y = 0;
-
-        // 2. SMART SEARCH: Look for collider on Parent OR Children
-        Collider targetCol = target.GetComponentInChildren<Collider>(); // CHANGED THIS LINE
-        
-        Vector3 targetPoint;
-
-        if (targetCol != null)
-        {
-            // Found a collider (maybe on a child mesh)! 
-            // Calculate closest point on THAT surface.
-            Vector3 closestPoint3D = targetCol.ClosestPoint(playerPos);
-            targetPoint = closestPoint3D;
-            targetPoint.y = 0;
-            
-            // Debug: Prove we found it
-            // Debug.Log($"[SMART DIST] Found Collider on: {targetCol.name}"); 
-        }
-        else
-        {
-            // Still no collider? Use position, but warn the user.
-            targetPoint = target.position;
-            targetPoint.y = 0;
-        }
-
-        float rawDistance = Vector3.Distance(flatPlayerPos, targetPoint);
-        return Mathf.Max(0, rawDistance - playerRadius);
     }
 
     void OnDrawGizmos()
@@ -506,11 +481,10 @@ public class SceneDirector : MonoBehaviour
         float playerRadius = 0.5f;
 
         // Try to get real values from CharacterController
-        var cc = playerScript.GetComponent<CharacterController>();
-        if (cc != null)
+        if (playerCC != null)
         {
-            playerHeight = cc.height * playerScript.transform.lossyScale.y;
-            playerRadius = cc.radius * playerScript.transform.lossyScale.x;
+            playerHeight = playerCC.height * playerScript.transform.lossyScale.y;
+            playerRadius = playerCC.radius * playerScript.transform.lossyScale.x;
         }
 
         // 2. Find the "Closest Point on the Player's Vertical Line"

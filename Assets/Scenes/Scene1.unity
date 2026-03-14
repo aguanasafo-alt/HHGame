@@ -8414,8 +8414,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: Damn, I'm late to class again, how is it possible that a 24 year
-      old man isn't able to manage his own time properly
+    dialogText: Twenty-four years old and I still can't get out the door on time.
+      Mateo would love this.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: 
@@ -8432,7 +8432,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: My Lunch, I cannot forget it!
+    dialogText: My lunch. Can't forget it. Mateo said he hid it somewhere.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: 
@@ -8484,8 +8484,8 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: "You\u2019ve got to be kidding me. Of course. The one place I\u2019d
-      need a ladder for."
+    dialogText: "You have got to be kidding me. Of course he put it up there.
+      Of course."
     dialogType: 1
     targetObject: {fileID: 170143107}
     expressionName: 
@@ -8502,7 +8502,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: Nope. Not even close. I should go for the ladder
+    dialogText: Not even close. I need the ladder.
     dialogType: 1
     targetObject: {fileID: 170143107}
     expressionName: 
@@ -8553,7 +8553,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "H.. Hi. Um\u2026 excuse me?"
+    dialogText: "H-hey. Sorry, I didn\u2019t know anyone was in here\u2014"
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sorrow
@@ -8570,7 +8570,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Oh. Wow. Okay. She\u2019s\u2026 really up there. Who\u2026?"
+    dialogText: "Oh. I have to tilt my head back just to look at her. Who is she?"
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sorrow
@@ -8587,7 +8587,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "I\u2019m sorry. I didn\u2019t mean to scare you. The door was open."
+    dialogText: "Sorry. Didn\u2019t mean to startle you. The door was unlocked."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sorrow
@@ -8604,8 +8604,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "N-no! It\u2019s\u2026 it\u2019s fine! I was just, uh\u2026 (I gestured
-      vaguely toward the wardrobe, my face is flushing.) Just\u2026 looking for something."
+    dialogText: "No, I\u2019m not\u2014 I was just looking for something. Up on
+      that shelf. It\u2019s nothing, don\u2019t worry about it."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sorrow
@@ -8622,7 +8622,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: ???
+    dialogText: "\u2026Is that a lunchbox? Up there?"
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Surprised
@@ -8656,8 +8656,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "How did she\u2014? Of course she saw it. She\u2019s practically
-      eye-level with the stupid thing"
+    dialogText: "Of course she saw it. She\u2019s practically eye-level with the
+      shelf. She can probably read the label."
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Surprised
@@ -8674,8 +8674,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Yeah. Yeah, it\u2019s my lunch. My friend thinks he\u2019s funny.
-      It\u2019s not a big deal, I\u2019ll just\u2026 find a chair or something."
+    dialogText: "Yeah. My roommate hid it up there. He thinks he\u2019s hilarious.
+      I\u2019ll just\u2026 find something to stand on."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Surprised
@@ -8794,9 +8794,9 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "She just\u2026 reached it. Like it was nothing. She didn't even
-      stretch. She can see the dust on top of that shelf. I couldn't reach it even
-      jumping."
+    dialogText: "She just\u2026 reached up and grabbed it. Didn\u2019t step forward.
+      Didn\u2019t strain. Like the shelf was at chest height. I couldn\u2019t touch
+      it even jumping off a chair."
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -8813,7 +8813,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Oh. Thanks. That\u2019s, um\u2026 really helpful."
+    dialogText: "Oh. Thanks. That was\u2026 really kind of you."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8830,8 +8830,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "It\u2019s no trouble. I\u2019m Lina, by the way. I\u2019m\u2026
-      your new roommate. The housing department said I could move in today."
+    dialogText: "It\u2019s nothing. I\u2019m Lina, by the way. Your new roommate.
+      I got the keys this morning."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Joy
@@ -8848,8 +8848,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Roommate. Right. The new transfer. They didn\u2019t say she was
-      a\u2026 a skyscraper. A really, really pretty skyscraper."
+    dialogText: "Roommate. Right. The new transfer. They didn\u2019t mention
+      she was\u2026 that she was\u2026"
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8866,8 +8866,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Jose. I\u2019m Jose. Nice to meet you. And thanks again. For the,
-      uh, rescue."
+    dialogText: "Jose. I\u2019m Jose. Nice to meet you. And thanks\u2026 for
+      the lunch thing."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8884,8 +8884,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "Nice to meet you, Jose. I\u2019ll let you get to class. Don\u2019t
-      want to make you late."
+    dialogText: "Nice to meet you, Jose. You should get going. I wouldn\u2019t
+      want to make you even later."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8919,7 +8919,7 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: "Right. Yeah. Class. See you\u2026 around, Lina."
+    dialogText: "Right. Yeah. See you\u2026 around."
     dialogType: 0
     targetObject: {fileID: 577727333}
     expressionName: 
@@ -8936,7 +8936,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: Okay. New roommate. Lina. Remember to look up when you talk to her.
+    dialogText: New roommate. Lina. Note to self - look up when you talk to her.
     dialogType: 1
     targetObject: {fileID: 577727333}
     expressionName: 
@@ -9602,7 +9602,7 @@ MonoBehaviour:
   crouchSpeed: 1
   jumpHeight: 0.2
   gravity: -9.81
-  mouseSensitivity: 50
+  mouseSensitivity: 0.05
   lookXLimit: 80
   crouchHeight: 0.3
   standingHeight: 2

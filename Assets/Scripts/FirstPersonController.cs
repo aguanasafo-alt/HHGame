@@ -16,7 +16,7 @@ public class FirstPersonController : MonoBehaviour
     public float gravity = -9.81f;
 
     [Header("Look Settings")]
-    public float mouseSensitivity = 10.0f; // Higher default for New Input System
+    public float mouseSensitivity = 0.05f; // Raw delta from New Input System — no deltaTime needed
     public float lookXLimit = 80.0f;
 
     [Header("Crouch Settings")]
@@ -57,9 +57,9 @@ public class FirstPersonController : MonoBehaviour
             // Read raw mouse delta
             Vector2 mouseDelta = Mouse.current.delta.ReadValue();
             
-            // Apply sensitivity and Time.deltaTime to make it frame-rate independent
-            float lookX = mouseDelta.x * mouseSensitivity * Time.deltaTime;
-            float lookY = mouseDelta.y * mouseSensitivity * Time.deltaTime;
+            // Apply sensitivity — raw mouse delta is already per-frame, no deltaTime needed
+            float lookX = mouseDelta.x * mouseSensitivity;
+            float lookY = mouseDelta.y * mouseSensitivity;
 
             rotationX += -lookY;
             rotationX = Mathf.Clamp(rotationX, -lookXLimit, lookXLimit);

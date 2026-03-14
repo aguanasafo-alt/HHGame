@@ -8434,7 +8434,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: Class was really bored...
+    dialogText: Class was brutal today. I can barely think straight.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8468,7 +8468,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Where is it? I need that phone to study. I had it last night.
+    dialogText: Where did I put my phone? I had it last night, I swear.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8502,7 +8502,7 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: Seriously? Where I put it?
+    dialogText: It was right here. I swear it was right here on the desk.
     dialogType: 1
     targetObject: {fileID: 1071323314}
     expressionName: Fcl_ALL_Neutral
@@ -8519,7 +8519,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: It's not here. Maybe Lina knows...
+    dialogText: It\u2019s not here. Lina\u2019s home. She wouldn\u2019t have\u2026
+      actually. She absolutely would.
     dialogType: 1
     targetObject: {fileID: 1071323314}
     expressionName: 
@@ -8553,7 +8554,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: Looking for your phone?
+    dialogText: Looking for something?
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8570,7 +8571,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Yeah. My cellphone. Have you seen it?
+    dialogText: My phone. Have you seen it?
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8604,7 +8605,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Well, thanks. I\u2019ll take it now."
+    dialogText: "Okay. Thanks. I\u2019ll take it now."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8655,7 +8656,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: I know what I have. I asked if you needed something.
+    dialogText: I know what I have. I asked if you needed something from me.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8672,8 +8673,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "She\u2019s doing it again. She wants me to ask her help. The calm
-      little questions."
+    dialogText: "There it is. She wants me to ask. Those quiet little questions,
+      like she\u2019s got all the time in the world. God I hate that."
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8690,7 +8691,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: I have it, come here I'll give it to you
+    dialogText: It\u2019s right here. Come on over.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8792,7 +8793,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "I\u2019m sorry. I just put them while I was ordering my stuff"
+    dialogText: "Oh, you want it? It\u2019s right here."
     dialogType: 0
     targetObject: {fileID: 1962289884}
     expressionName: Fcl_ALL_Fun
@@ -8826,7 +8827,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Oh, you have got to be kidding me. This is a joke
+    dialogText: You cannot be serious right now.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -8843,7 +8844,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Very funny. Hand it over, Lina.
+    dialogText: Very funny, Lina. Just give it to me.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -8860,7 +8861,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "I am handing it over. It\u2019s right here"
+    dialogText: "I am. It\u2019s right here. Come and get it."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -8962,7 +8963,7 @@ MonoBehaviour:
     actor: 1
     canMove: 1
     canLook: 1
-    dialogText: Even if we are at the same height, my arms are longer Jose.
+    dialogText: Even sitting, Jose. My arms are longer than yours.
     dialogType: 1
     targetObject: {fileID: 111121280}
     expressionName: Fcl_ALL_Fun
@@ -9013,8 +9014,8 @@ MonoBehaviour:
     actor: 1
     canMove: 1
     canLook: 1
-    dialogText: This is unbelievable Jose, I am not even standing. What would you
-      do when...
+    dialogText: Jose. I\u2019m not even standing right now. Think about that.
+      I\u2019m sitting down.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -9082,7 +9083,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: What are you doing now? Climb? Common, get it little guy...
+    dialogText: What are you going to do? Climb? Come on, little guy. Try.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9133,12 +9134,12 @@ MonoBehaviour:
     actor: 1
     canMove: 1
     canLook: 1
-    dialogText: I am waiting Jose
+    dialogText: I\u2019m right here, Jose.
     dialogType: 1
     targetObject: {fileID: 845486094}
     expressionName: Fcl_ALL_Neutral
     expressionIntensity: 100
-    animationTrigger: 
+    animationTrigger:
     lookAtPlayer: 1
   - actionName: Lina Teases
     type: 3
@@ -9184,7 +9185,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: You know wha? I am lowering it, even easier for you
+    dialogText: You know what? I\u2019ll be generous. Here\u2026 lowering it
+      a little. There. Much easier now, right?
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9218,7 +9220,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: Common shortie it is just here! Aren't you able to reach this?
+    dialogText: It\u2019s right here, shortie. Just a few more inches.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9235,7 +9237,7 @@ MonoBehaviour:
     actor: 1
     canMove: 1
     canLook: 1
-    dialogText: I am waiting Jose
+    dialogText: Take your time.
     dialogType: 1
     targetObject: {fileID: 845486094}
     expressionName: Fcl_ALL_Neutral
@@ -9252,9 +9254,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "This is what trying to fight me looks like, Jose. This is what your
-      jumping really is. It\u2019s nothing. It\u2019s air. I don\u2019t even have
-      to try."
+    dialogText: "This is what it looks like when you fight me, Jose. This is your
+      best effort. You\u2019re not even close. You never were."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9271,8 +9272,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: Look at us... Look our difference... Se how you can barely mantain
-      eye contact with me
+    dialogText: "Look at us. Just\u2026 look. You have to strain your neck just
+      to find my face."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9289,8 +9290,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: You want this? Then you ask. Properly. You acknowledge the reality.
-      Or you stay down there. And you get nothing.
+    dialogText: "If you want this, you ask. Properly. You acknowledge what\u2019s
+      real between us. Or you stay there\u2026 and you get nothing."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -9307,7 +9308,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Please
+    dialogText: "\u2026Please."
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Fun
@@ -9392,7 +9393,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: The lesson is learned now. I know it is.
+    dialogText: Good. I hope that\u2019s clear now.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_All_Fun
@@ -9409,7 +9410,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: This is absurd. She could do this... Anytime she want
+    dialogText: This is insane. She could do that\u2026 whenever she wants.
+      With anything she wants.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sarrow
@@ -9460,7 +9462,7 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: What I'm gonna do all the semester?
+    dialogText: What am I supposed to do for the rest of this semester?
     dialogType: 1
     targetObject: {fileID: 1544392788}
     expressionName: 
@@ -9477,7 +9479,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: I will need to get use to this
+    dialogText: I need to find a way to live with this.
     dialogType: 1
     targetObject: {fileID: 1544392788}
     expressionName: 
@@ -10143,7 +10145,7 @@ MonoBehaviour:
   crouchSpeed: 1
   jumpHeight: 0.2
   gravity: -9.81
-  mouseSensitivity: 50
+  mouseSensitivity: 0.05
   lookXLimit: 80
   crouchHeight: 0.3
   standingHeight: 2

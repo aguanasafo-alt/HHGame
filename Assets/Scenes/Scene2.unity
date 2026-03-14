@@ -8227,7 +8227,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Class was really bored...
+    dialogText: Class was unbearably boring.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Close
@@ -8244,7 +8244,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Oh, is she sleeping? How was her Name?
+    dialogText: Is she asleep? What\u2019s her name again\u2026 right. Lina.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Close
@@ -8261,7 +8261,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Lina... Lina the skykrapper... Ok no, I cannot say she that but...
+    dialogText: Lina\u2026 I can\u2019t keep thinking of her like that. But god.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Close
@@ -8278,7 +8278,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: She is huge, I never felt that small before... Is... Her... her
+    dialogText: She\u2019s just sitting there and I still feel small. How is that
+      even possible.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Close
@@ -8295,8 +8296,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: She brought her bed... it is huge too... Damn, now the room feels
-      smaller
+    dialogText: She brought her own bed. Of course she did. Now the whole room
+      feels like it shrank.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Close
@@ -8347,7 +8348,7 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: My math book is...
+    dialogText: Where\u2019s my math book? I left it right here on the desk.
     dialogType: 1
     targetObject: {fileID: 1571243487}
     expressionName: Fcl_EYE_Close
@@ -8364,7 +8365,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: What? My books were here! Was Lina? Did she move my books?
+    dialogText: Wait. My books were here. She moved my books.
     dialogType: 1
     targetObject: {fileID: 1571243487}
     expressionName: 
@@ -8398,7 +8399,7 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: Oh, you have got to be kidding me. She moved it? Without asking?
+    dialogText: Oh you have got to be kidding me.
     dialogType: 1
     targetObject: {fileID: 841099684}
     expressionName: Fcl_EYE_Close
@@ -8415,7 +8416,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: Damn... Of course... I hope she did not hide the lader too
+    dialogText: Of course. Please tell me she didn\u2019t move the ladder too.
     dialogType: 1
     targetObject: {fileID: 841099684}
     expressionName: 
@@ -8500,8 +8501,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: You have to be kidding me... She is just... at my same height but
-      she is... sitting there...
+    dialogText: She\u2019s sitting down right now. We\u2019re almost eye level
+      and it still somehow feels like she\u2019s looking down.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8518,7 +8519,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: My book. Why is it up there?
+    dialogText: Why is my book up there?
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8535,7 +8536,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: ???
+    dialogText: Hm?
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Surprised
@@ -8552,9 +8553,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "Oh. I was tidying the shared spaces. Your desk looked a bit cluttered,
-      and I thought having some books on the higher shelf would free up space. It\u2019s
-      safer up there, too."
+    dialogText: "Oh. I was organizing a bit. Your desk was getting cluttered, so
+      I moved some things to the upper shelf. More space that way."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Sorrow
@@ -8571,8 +8571,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Safer? From what? It was fine on my desk. In my space. You could
-      have asked.
+    dialogText: It was fine on my desk. You could have asked first.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8589,8 +8588,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: I was just trying to help. The room feels more balanced when things
-      are put away properly.
+    dialogText: I was only trying to help. Things feel more settled when the
+      space is tidy.
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Sorrow
@@ -8607,8 +8606,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Balanced? It\u2019s not about balance, Lina, it\u2019s about you
-      moving my things! What if I rearranged your stuff?"
+    dialogText: "It\u2019s not about tidy, Lina. It\u2019s about you moving my
+      things without asking. What if I moved yours?"
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8625,7 +8624,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "If you could reach it, you\u2019d be welcome to try."
+    dialogText: "If you could reach it, you\u2019d be welcome to."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_BRW_Joy
@@ -8642,8 +8641,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Did she just\u2026? Wow. Okay. That\u2019s a low blow. A really,
-      really tall low blow."
+    dialogText: "Did she just\u2026? Wow. Okay. She went there."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8660,8 +8658,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: "I\u2026 I didn\u2019t mean it like that. Jose, I\u2019m sorry. That
-      was\u2026"
+    dialogText: "I\u2026 I didn\u2019t mean it like that. Jose. That was unkind."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sorrow
@@ -8678,7 +8675,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "Just\u2026 forget it. Can you just hand me my book, please?"
+    dialogText: "Forget it. Just hand me the book."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8797,8 +8794,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Is she doing this in purpose? To make me feel small? No, it should
-      be my mind... Damn she is so tall!!
+    dialogText: Is she doing this on purpose? No. That\u2019s ridiculous. She\u2019s
+      just\u2026 she\u2019s so unbelievably tall. That\u2019s the whole problem.
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Fun
@@ -8815,8 +8812,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: Th... th... thank you. Could you leave them somewhere l... lower
-      next time?
+    dialogText: Th\u2014 thanks. Could you maybe leave my things somewhere I
+      can actually reach?
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Sarrow
@@ -8833,7 +8830,7 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: Oh! Sure, sorry I didn't think it was that high for you
+    dialogText: "Oh! Sorry, I didn\u2019t realize it was out of reach for you."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_All_Fun
@@ -8850,7 +8847,8 @@ MonoBehaviour:
     actor: 1
     canMove: 0
     canLook: 1
-    dialogText: If you need anything else up high, Jose, just ask. Really.
+    dialogText: "And if you ever need anything off a high shelf\u2026 just say
+      the word."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_EYE_Joy
@@ -8884,7 +8882,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "I\u2019ll, uh, keep that in mind. Thanks, Lina"
+    dialogText: "I\u2019ll\u2026 keep that in mind."
     dialogType: 0
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8901,8 +8899,8 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 1
-    dialogText: "She\u2019s just being nice. Helpful. So why do I feel like I just
-      got\u2026 assessed?"
+    dialogText: "She\u2019s just being nice. That\u2019s all that was. So why
+      does it feel like I just got measured?"
     dialogType: 1
     targetObject: {fileID: 0}
     expressionName: Fcl_ALL_Neutral
@@ -8936,7 +8934,8 @@ MonoBehaviour:
     actor: 0
     canMove: 1
     canLook: 1
-    dialogText: She makes me feel so stupidly small
+    dialogText: She makes me feel so small. And the worst part is she doesn\u2019t
+      even mean to.
     dialogType: 1
     targetObject: {fileID: 1544392788}
     expressionName: 
@@ -8953,7 +8952,7 @@ MonoBehaviour:
     actor: 0
     canMove: 0
     canLook: 0
-    dialogText: I will need to get use to this
+    dialogText: I\u2019m going to have to get used to this.
     dialogType: 1
     targetObject: {fileID: 1544392788}
     expressionName: 
@@ -9619,7 +9618,7 @@ MonoBehaviour:
   crouchSpeed: 1
   jumpHeight: 0.2
   gravity: -9.81
-  mouseSensitivity: 50
+  mouseSensitivity: 0.05
   lookXLimit: 80
   crouchHeight: 0.3
   standingHeight: 2

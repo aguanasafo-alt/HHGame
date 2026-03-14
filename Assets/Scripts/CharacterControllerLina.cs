@@ -22,12 +22,25 @@ public class CharacterControllerLina : MonoBehaviour
     public float secondsPerCharacter = 0.06f; // Adjust this to match voice speed
     
     private string[] vowels = { "Fcl_MTH_A", "Fcl_MTH_I", "Fcl_MTH_U", "Fcl_MTH_E", "Fcl_MTH_O" };
+    private int[] cachedVowelIndices;
+    private int activeExpressionIndex = -1;
     private Coroutine talkingRoutine;
 
     // Internal state
     private bool isTrackingPlayer = false;
     private Transform trackingTarget;
     private float currentWeight = 0.0f;
+
+    void Start()
+    {
+        if (faceRenderer != null)
+        {
+            Mesh mesh = faceRenderer.sharedMesh;
+            cachedVowelIndices = new int[vowels.Length];
+            for (int i = 0; i < vowels.Length; i++)
+                cachedVowelIndices[i] = mesh.GetBlendShapeIndex(vowels[i]);
+        }
+    }
 
     void LateUpdate()
     {
@@ -108,16 +121,14 @@ public class CharacterControllerLina : MonoBehaviour
 
     IEnumerator AnimateMouthProcess(float duration)
     {
-        int[] vowelIndices = new int[vowels.Length];
-        Mesh mesh = faceRenderer.sharedMesh;
-        for (int i = 0; i < vowels.Length; i++) vowelIndices[i] = mesh.GetBlendShapeIndex(vowels[i]);
+        if (cachedVowelIndices == null || cachedVowelIndices.Length == 0) yield break;
 
         float endTime = Time.time + duration;
 
         // Loop until time runs out
         while (Time.time < endTime)
         {
-            int targetIndex = vowelIndices[Random.Range(0, vowels.Length)];
+            int targetIndex = cachedVowelIndices[Random.Range(0, cachedVowelIndices.Length)];
             if (targetIndex == -1) { yield return null; continue; }
 
             // 1. OPEN MOUTH
@@ -151,11 +162,10 @@ public class CharacterControllerLina : MonoBehaviour
 
     void ResetMouth()
     {
-        if (faceRenderer == null) return;
-        foreach (string v in vowels)
+        if (faceRenderer == null || cachedVowelIndices == null) return;
+        for (int i = 0; i < cachedVowelIndices.Length; i++)
         {
-            int idx = faceRenderer.sharedMesh.GetBlendShapeIndex(v);
-            if (idx != -1) faceRenderer.SetBlendShapeWeight(idx, 0);
+            if (cachedVowelIndices[i] != -1) faceRenderer.SetBlendShapeWeight(cachedVowelIndices[i], 0);
         }
     }
 
@@ -163,11 +173,12 @@ public class CharacterControllerLina : MonoBehaviour
     public void SetHeadTracking(bool isActive, Transform target) { isTrackingPlayer = isActive; trackingTarget = target; }
     public void SetExpression(string expressionName, float intensity) {
         if (faceRenderer == null) return;
-        Mesh mesh = faceRenderer.sharedMesh;
-        for (int i = 0; i < mesh.blendShapeCount; i++) faceRenderer.SetBlendShapeWeight(i, 0);
+        // Only reset the previously active expression — avoids killing lip sync
+        if (activeExpressionIndex != -1) faceRenderer.SetBlendShapeWeight(activeExpressionIndex, 0);
+        activeExpressionIndex = -1;
         if (!string.IsNullOrEmpty(expressionName)) {
-            int index = mesh.GetBlendShapeIndex(expressionName);
-            if (index != -1) faceRenderer.SetBlendShapeWeight(index, intensity);
+            int index = faceRenderer.sharedMesh.GetBlendShapeIndex(expressionName);
+            if (index != -1) { faceRenderer.SetBlendShapeWeight(index, intensity); activeExpressionIndex = index; }
         }
     }
     public void PlayAnimation(string triggerName) {
